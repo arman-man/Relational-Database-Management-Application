@@ -2,7 +2,7 @@
 
 ## Overview
 
-A database application focused on relational data management, transactional operations, access controls, and reporting. The application combines a Next.js interface and server-side API routes with a PostgreSQL database.
+Developed a Docker-based application using Next.js and PostgreSQL with REST APIs, parameterized SQL queries, database transactions, and role-based access controls.
 
 ## Technology Stack
 
