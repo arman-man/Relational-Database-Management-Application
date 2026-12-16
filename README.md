@@ -29,8 +29,4 @@ A collaborative database application focused on relational data management, tran
 
 ## Architecture
 
-The application uses a web interface, server-side API routes, and a repository layer that encapsulates SQL queries and transactional operations. Shared validation logic checks input before database operations. Reporting queries perform aggregations within PostgreSQL. The original development environment used Docker Compose to run the application and database services.
-
-## Project Status
-
-The project was developed and tested locally using Docker Compose. This reference copy is not configured to run.
+The application uses a web interface, server-side API routes, and a repository layer that encapsulates SQL queries and transactional operations. Shared validation logic checks input before database operations. Reporting queries perform aggregations within PostgreSQL. The development environment used Docker Compose to run the application and database services.
