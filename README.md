@@ -2,7 +2,7 @@
 
 ## Overview
 
-A collaborative database application focused on relational data management, transactional operations, access controls, and reporting. The application combines a Next.js interface and server-side API routes with a PostgreSQL database.
+A database application focused on relational data management, transactional operations, access controls, and reporting. The application combines a Next.js interface and server-side API routes with a PostgreSQL database.
 
 ## Technology Stack
 
